@@ -1,1 +1,0 @@
-# Jewelry Recommender Backend

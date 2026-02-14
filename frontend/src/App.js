@@ -21,11 +21,13 @@ export default function App() {
     setError(null);
     setSearchTitle(`Results for "${normalized}"`);
     try {
-      const res = await axios.post("/recommend/text", { query: normalized });
+      const res = await axios.post("/search/text", { query: normalized });
       setRecommendations(res.data.results || []);
     } catch (err) {
       console.error(err);
-      const message = err?.response?.data?.detail || "Failed to fetch recommendations. Please try again.";
+      const message =
+        err?.response?.data?.detail ||
+        "Failed to fetch recommendations. Please try again.";
       setError(message);
     } finally {
       setLoading(false);
@@ -42,10 +44,13 @@ export default function App() {
     formData.append("file", file);
 
     try {
-      const res = await axios.post("/recommend/image", formData, {
+      const res = await axios.post("/search/image", formData, {
         headers: { "Content-Type": "multipart/form-data" },
       });
-      setRecommendations(res.data.results || []);
+      // /search/image returns array directly, not wrapped in {results: []}
+      setRecommendations(
+        Array.isArray(res.data) ? res.data : res.data.results || [],
+      );
     } catch (err) {
       console.error(err);
       setError("Failed to analyze image. Please try again.");
