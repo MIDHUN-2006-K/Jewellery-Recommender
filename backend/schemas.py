@@ -1,5 +1,5 @@
 from pydantic import BaseModel
-from typing import List, Optional
+from typing import List, Optional, Literal
 
 class SearchResult(BaseModel):
     id: str
@@ -16,4 +16,22 @@ class TextSearchRequest(BaseModel):
 class TextSearchResponse(BaseModel):
     query: str
     refined_query: Optional[str] = None
+    results: List[SearchResult]
+
+
+# ── Chat / Conversational Search ────────────────────────────
+
+class ChatSearchRequest(BaseModel):
+    session_id: str
+    message: str
+
+class ChatMessageResponse(BaseModel):
+    """Returned when the assistant needs more information."""
+    type: Literal["message"] = "message"
+    message: str
+
+class ChatResultsResponse(BaseModel):
+    """Returned when the assistant has enough context to search."""
+    type: Literal["results"] = "results"
+    query: str
     results: List[SearchResult]

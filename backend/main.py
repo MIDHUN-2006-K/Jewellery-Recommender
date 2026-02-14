@@ -36,13 +36,18 @@ log_startup(f"Path: {sys.path}")
 # Add parent directory to path to import existing modules
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from backend.schemas import SearchResult, TextSearchRequest, TextSearchResponse
+from backend.schemas import (
+    SearchResult, TextSearchRequest, TextSearchResponse,
+    ChatSearchRequest, ChatMessageResponse, ChatResultsResponse,
+)
 from backend.config import DATA_DIR, INDEX_DIR
 from backend.models.clip import get_image_embedding
 from backend.search import image_search, sketch_search
 from backend.utils.captioning import generate_caption
 from backend.utils.sketch_utils import photo_to_sketch_database
+from backend.services.chat_service import process_message
 from tqdm import tqdm
+import time as _time
 
 # --- LIFESPAN MANAGER (Replaces initialize_system) ---
 @asynccontextmanager
@@ -194,6 +199,19 @@ app.add_middleware(
 app.mount("/data", StaticFiles(directory=DATA_DIR), name="data")
 
 
+def _enrich_image_url(raw_path: str) -> str:
+    """Convert an absolute image path to a frontend-friendly URL."""
+    clean_data_dir = DATA_DIR.replace("\\", "/")
+    clean_img_path = raw_path.replace("\\", "/")
+    if clean_img_path.startswith(clean_data_dir):
+        rel_path = clean_img_path[len(clean_data_dir):].strip("/")
+    elif "data/images" in clean_img_path:
+        rel_path = clean_img_path.split("data/images")[-1].strip("/")
+    else:
+        rel_path = os.path.basename(clean_img_path)
+    return f"http://localhost:8000/data/{rel_path}?t={int(_time.time())}"
+
+
 @app.post("/search/text", response_model=TextSearchResponse)
 async def search_by_text(req: TextSearchRequest):
     try:
@@ -340,6 +358,38 @@ async def search_by_sketch(file: UploadFile = File(...)):
         import traceback
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
+
+# ── Conversational Chat Search ──────────────────────────────────────────
+
+@app.post("/chat/search")
+async def chat_search(req: ChatSearchRequest):
+    try:
+        print(f"💬 CHAT [{req.session_id}]: '{req.message}'")
+        llm_result = process_message(req.session_id, req.message)
+
+        if not llm_result.get("search_ready"):
+            return ChatMessageResponse(message=llm_result.get("response", ""))
+
+        # LLM decided we have enough context → run hybrid search
+        refined_query = llm_result["refined_query"]
+        print(f"💬 CHAT → SEARCH: '{refined_query}'")
+
+        raw_results = image_search.search_by_text(refined_query, top_k=30)
+        results = []
+        for r in raw_results:
+            r["image_path"] = _enrich_image_url(r["image_path"])
+            results.append(r)
+
+        return ChatResultsResponse(
+            query=refined_query,
+            results=results[:30],
+        )
+    except Exception as e:
+        print(f"❌ CHAT ERROR: {e}")
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(status_code=500, detail=f"Chat search failed: {str(e)}")
+
 
 if __name__ == "__main__":
     import uvicorn
