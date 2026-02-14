@@ -1,0 +1,3836 @@
+[
+  {
+    "filename": "necklace/necklace_1.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 0
+  },
+  {
+    "filename": "necklace/necklace_10.jpg",
+    "tags": [
+      "bracelet"
+    ],
+    "category": "Bracelet",
+    "embedding_index": 1
+  },
+  {
+    "filename": "necklace/necklace_100.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 2
+  },
+  {
+    "filename": "necklace/necklace_101.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 3
+  },
+  {
+    "filename": "necklace/necklace_102.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 4
+  },
+  {
+    "filename": "necklace/necklace_103.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 5
+  },
+  {
+    "filename": "necklace/necklace_104.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 6
+  },
+  {
+    "filename": "necklace/necklace_105.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 7
+  },
+  {
+    "filename": "necklace/necklace_106.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 8
+  },
+  {
+    "filename": "necklace/necklace_107.jpg",
+    "tags": [
+      "silver jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 9
+  },
+  {
+    "filename": "necklace/necklace_108.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 10
+  },
+  {
+    "filename": "necklace/necklace_109.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 11
+  },
+  {
+    "filename": "necklace/necklace_110.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 12
+  },
+  {
+    "filename": "necklace/necklace_111.jpg",
+    "tags": [
+      "statement jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 13
+  },
+  {
+    "filename": "necklace/necklace_112.jpg",
+    "tags": [
+      "statement jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 14
+  },
+  {
+    "filename": "necklace/necklace_113.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 15
+  },
+  {
+    "filename": "necklace/necklace_114.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 16
+  },
+  {
+    "filename": "necklace/necklace_115.jpg",
+    "tags": [
+      "bangle",
+      "bracelet"
+    ],
+    "category": "Bangle",
+    "embedding_index": 17
+  },
+  {
+    "filename": "necklace/necklace_116.jpg",
+    "tags": [
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 18
+  },
+  {
+    "filename": "necklace/necklace_117.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 19
+  },
+  {
+    "filename": "necklace/necklace_118.jpg",
+    "tags": [
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 20
+  },
+  {
+    "filename": "necklace/necklace_119.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 21
+  },
+  {
+    "filename": "necklace/necklace_12.jpg",
+    "tags": [
+      "statement jewelry",
+      "cocktail jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 22
+  },
+  {
+    "filename": "necklace/necklace_120.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 23
+  },
+  {
+    "filename": "necklace/necklace_121.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 24
+  },
+  {
+    "filename": "necklace/necklace_122.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 25
+  },
+  {
+    "filename": "necklace/necklace_123.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 26
+  },
+  {
+    "filename": "necklace/necklace_124.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "modern jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 27
+  },
+  {
+    "filename": "necklace/necklace_125.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "cocktail jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 28
+  },
+  {
+    "filename": "necklace/necklace_126.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 29
+  },
+  {
+    "filename": "necklace/necklace_127.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 30
+  },
+  {
+    "filename": "necklace/necklace_128.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 31
+  },
+  {
+    "filename": "necklace/necklace_129.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 32
+  },
+  {
+    "filename": "necklace/necklace_130.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 33
+  },
+  {
+    "filename": "necklace/necklace_131.jpg",
+    "tags": [
+      "pendant"
+    ],
+    "category": "Pendant",
+    "embedding_index": 34
+  },
+  {
+    "filename": "necklace/necklace_132.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 35
+  },
+  {
+    "filename": "necklace/necklace_133.jpg",
+    "tags": [
+      "art deco jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 36
+  },
+  {
+    "filename": "necklace/necklace_134.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 37
+  },
+  {
+    "filename": "necklace/necklace_135.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 38
+  },
+  {
+    "filename": "necklace/necklace_136.jpg",
+    "tags": [
+      "necklace"
+    ],
+    "category": "Necklace",
+    "embedding_index": 39
+  },
+  {
+    "filename": "necklace/necklace_137.jpg",
+    "tags": [
+      "necklace",
+      "pendant"
+    ],
+    "category": "Necklace",
+    "embedding_index": 40
+  },
+  {
+    "filename": "necklace/necklace_138.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 41
+  },
+  {
+    "filename": "necklace/necklace_139.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 42
+  },
+  {
+    "filename": "necklace/necklace_14.jpg",
+    "tags": [
+      "cocktail jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 43
+  },
+  {
+    "filename": "necklace/necklace_141.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 44
+  },
+  {
+    "filename": "necklace/necklace_143.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 45
+  },
+  {
+    "filename": "necklace/necklace_144.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 46
+  },
+  {
+    "filename": "necklace/necklace_145.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 47
+  },
+  {
+    "filename": "necklace/necklace_146.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 48
+  },
+  {
+    "filename": "necklace/necklace_147.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 49
+  },
+  {
+    "filename": "necklace/necklace_149.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 50
+  },
+  {
+    "filename": "necklace/necklace_15.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 51
+  },
+  {
+    "filename": "necklace/necklace_151.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 52
+  },
+  {
+    "filename": "necklace/necklace_153.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 53
+  },
+  {
+    "filename": "necklace/necklace_154.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 54
+  },
+  {
+    "filename": "necklace/necklace_155.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 55
+  },
+  {
+    "filename": "necklace/necklace_156.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 56
+  },
+  {
+    "filename": "necklace/necklace_158.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 57
+  },
+  {
+    "filename": "necklace/necklace_16.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 58
+  },
+  {
+    "filename": "necklace/necklace_160.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 59
+  },
+  {
+    "filename": "necklace/necklace_161.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 60
+  },
+  {
+    "filename": "necklace/necklace_162.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 61
+  },
+  {
+    "filename": "necklace/necklace_164.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "pendant"
+    ],
+    "category": "Pendant",
+    "embedding_index": 62
+  },
+  {
+    "filename": "necklace/necklace_165.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 63
+  },
+  {
+    "filename": "necklace/necklace_167.jpg",
+    "tags": [
+      "necklace"
+    ],
+    "category": "Necklace",
+    "embedding_index": 64
+  },
+  {
+    "filename": "necklace/necklace_169.jpg",
+    "tags": [
+      "emerald jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 65
+  },
+  {
+    "filename": "necklace/necklace_170.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 66
+  },
+  {
+    "filename": "necklace/necklace_171.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 67
+  },
+  {
+    "filename": "necklace/necklace_172.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 68
+  },
+  {
+    "filename": "necklace/necklace_173.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 69
+  },
+  {
+    "filename": "necklace/necklace_174.jpg",
+    "tags": [
+      "statement jewelry",
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 70
+  },
+  {
+    "filename": "necklace/necklace_175.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 71
+  },
+  {
+    "filename": "necklace/necklace_176.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 72
+  },
+  {
+    "filename": "necklace/necklace_177.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 73
+  },
+  {
+    "filename": "necklace/necklace_178.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 74
+  },
+  {
+    "filename": "necklace/necklace_179.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 75
+  },
+  {
+    "filename": "necklace/necklace_18.jpg",
+    "tags": [
+      "cocktail jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 76
+  },
+  {
+    "filename": "necklace/necklace_180.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 77
+  },
+  {
+    "filename": "necklace/necklace_181.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 78
+  },
+  {
+    "filename": "necklace/necklace_182.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 79
+  },
+  {
+    "filename": "necklace/necklace_183.jpg",
+    "tags": [
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 80
+  },
+  {
+    "filename": "necklace/necklace_184.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 81
+  },
+  {
+    "filename": "necklace/necklace_185.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 82
+  },
+  {
+    "filename": "necklace/necklace_186.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 83
+  },
+  {
+    "filename": "necklace/necklace_187.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 84
+  },
+  {
+    "filename": "necklace/necklace_188.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 85
+  },
+  {
+    "filename": "necklace/necklace_189.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 86
+  },
+  {
+    "filename": "necklace/necklace_19.jpg",
+    "tags": [
+      "cocktail jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 87
+  },
+  {
+    "filename": "necklace/necklace_190.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 88
+  },
+  {
+    "filename": "necklace/necklace_191.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 89
+  },
+  {
+    "filename": "necklace/necklace_192.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 90
+  },
+  {
+    "filename": "necklace/necklace_193.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 91
+  },
+  {
+    "filename": "necklace/necklace_194.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 92
+  },
+  {
+    "filename": "necklace/necklace_195.jpg",
+    "tags": [
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 93
+  },
+  {
+    "filename": "necklace/necklace_196.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 94
+  },
+  {
+    "filename": "necklace/necklace_197.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 95
+  },
+  {
+    "filename": "necklace/necklace_198.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 96
+  },
+  {
+    "filename": "necklace/necklace_199.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 97
+  },
+  {
+    "filename": "necklace/necklace_2.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 98
+  },
+  {
+    "filename": "necklace/necklace_20.jpg",
+    "tags": [
+      "gemstone jewelry",
+      "cocktail jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 99
+  },
+  {
+    "filename": "necklace/necklace_200.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 100
+  },
+  {
+    "filename": "necklace/necklace_201.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 101
+  },
+  {
+    "filename": "necklace/necklace_202.jpg",
+    "tags": [
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 102
+  },
+  {
+    "filename": "necklace/necklace_203.jpg",
+    "tags": [
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 103
+  },
+  {
+    "filename": "necklace/necklace_204.jpg",
+    "tags": [
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 104
+  },
+  {
+    "filename": "necklace/necklace_205.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 105
+  },
+  {
+    "filename": "necklace/necklace_206.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 106
+  },
+  {
+    "filename": "necklace/necklace_207.jpg",
+    "tags": [
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 107
+  },
+  {
+    "filename": "necklace/necklace_208.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 108
+  },
+  {
+    "filename": "necklace/necklace_209.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 109
+  },
+  {
+    "filename": "necklace/necklace_21.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 110
+  },
+  {
+    "filename": "necklace/necklace_210.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 111
+  },
+  {
+    "filename": "necklace/necklace_212.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 112
+  },
+  {
+    "filename": "necklace/necklace_213.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 113
+  },
+  {
+    "filename": "necklace/necklace_214.jpg",
+    "tags": [
+      "silver jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 114
+  },
+  {
+    "filename": "necklace/necklace_215.jpg",
+    "tags": [
+      "silver jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 115
+  },
+  {
+    "filename": "necklace/necklace_216.jpg",
+    "tags": [
+      "silver jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 116
+  },
+  {
+    "filename": "necklace/necklace_217.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "silver jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 117
+  },
+  {
+    "filename": "necklace/necklace_218.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 118
+  },
+  {
+    "filename": "necklace/necklace_219.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 119
+  },
+  {
+    "filename": "necklace/necklace_22.jpg",
+    "tags": [
+      "sapphire jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 120
+  },
+  {
+    "filename": "necklace/necklace_220.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 121
+  },
+  {
+    "filename": "necklace/necklace_221.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 122
+  },
+  {
+    "filename": "necklace/necklace_222.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 123
+  },
+  {
+    "filename": "necklace/necklace_223.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 124
+  },
+  {
+    "filename": "necklace/necklace_224.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 125
+  },
+  {
+    "filename": "necklace/necklace_225.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 126
+  },
+  {
+    "filename": "necklace/necklace_226.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 127
+  },
+  {
+    "filename": "necklace/necklace_227.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 128
+  },
+  {
+    "filename": "necklace/necklace_228.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 129
+  },
+  {
+    "filename": "necklace/necklace_229.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 130
+  },
+  {
+    "filename": "necklace/necklace_23.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 131
+  },
+  {
+    "filename": "necklace/necklace_230.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 132
+  },
+  {
+    "filename": "necklace/necklace_231.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 133
+  },
+  {
+    "filename": "necklace/necklace_232.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 134
+  },
+  {
+    "filename": "necklace/necklace_233.jpg",
+    "tags": [
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 135
+  },
+  {
+    "filename": "necklace/necklace_234.jpg",
+    "tags": [
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 136
+  },
+  {
+    "filename": "necklace/necklace_235.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 137
+  },
+  {
+    "filename": "necklace/necklace_236.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 138
+  },
+  {
+    "filename": "necklace/necklace_237.jpg",
+    "tags": [
+      "gemstone jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 139
+  },
+  {
+    "filename": "necklace/necklace_238.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 140
+  },
+  {
+    "filename": "necklace/necklace_239.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 141
+  },
+  {
+    "filename": "necklace/necklace_24.jpg",
+    "tags": [
+      "gemstone jewelry",
+      "cocktail jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 142
+  },
+  {
+    "filename": "necklace/necklace_240.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 143
+  },
+  {
+    "filename": "necklace/necklace_241.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 144
+  },
+  {
+    "filename": "necklace/necklace_242.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 145
+  },
+  {
+    "filename": "necklace/necklace_243.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 146
+  },
+  {
+    "filename": "necklace/necklace_244.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 147
+  },
+  {
+    "filename": "necklace/necklace_245.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 148
+  },
+  {
+    "filename": "necklace/necklace_246.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 149
+  },
+  {
+    "filename": "necklace/necklace_247.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 150
+  },
+  {
+    "filename": "necklace/necklace_248.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 151
+  },
+  {
+    "filename": "necklace/necklace_249.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 152
+  },
+  {
+    "filename": "necklace/necklace_25.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 153
+  },
+  {
+    "filename": "necklace/necklace_250.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 154
+  },
+  {
+    "filename": "necklace/necklace_251.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 155
+  },
+  {
+    "filename": "necklace/necklace_252.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 156
+  },
+  {
+    "filename": "necklace/necklace_253.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 157
+  },
+  {
+    "filename": "necklace/necklace_254.jpg",
+    "tags": [
+      "chain",
+      "minimalist jewelry"
+    ],
+    "category": "Chain",
+    "embedding_index": 158
+  },
+  {
+    "filename": "necklace/necklace_255.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 159
+  },
+  {
+    "filename": "necklace/necklace_256.jpg",
+    "tags": [
+      "chain"
+    ],
+    "category": "Chain",
+    "embedding_index": 160
+  },
+  {
+    "filename": "necklace/necklace_257.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 161
+  },
+  {
+    "filename": "necklace/necklace_258.jpg",
+    "tags": [
+      "chain"
+    ],
+    "category": "Chain",
+    "embedding_index": 162
+  },
+  {
+    "filename": "necklace/necklace_259.jpg",
+    "tags": [
+      "chain"
+    ],
+    "category": "Chain",
+    "embedding_index": 163
+  },
+  {
+    "filename": "necklace/necklace_26.jpg",
+    "tags": [
+      "sapphire jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 164
+  },
+  {
+    "filename": "necklace/necklace_260.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 165
+  },
+  {
+    "filename": "necklace/necklace_261.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "chain"
+    ],
+    "category": "Chain",
+    "embedding_index": 166
+  },
+  {
+    "filename": "necklace/necklace_262.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 167
+  },
+  {
+    "filename": "necklace/necklace_263.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "chain"
+    ],
+    "category": "Chain",
+    "embedding_index": 168
+  },
+  {
+    "filename": "necklace/necklace_264.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 169
+  },
+  {
+    "filename": "necklace/necklace_265.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 170
+  },
+  {
+    "filename": "necklace/necklace_266.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 171
+  },
+  {
+    "filename": "necklace/necklace_267.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 172
+  },
+  {
+    "filename": "necklace/necklace_268.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 173
+  },
+  {
+    "filename": "necklace/necklace_269.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 174
+  },
+  {
+    "filename": "necklace/necklace_27.jpg",
+    "tags": [
+      "gemstone jewelry",
+      "cocktail jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 175
+  },
+  {
+    "filename": "necklace/necklace_270.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 176
+  },
+  {
+    "filename": "necklace/necklace_271.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 177
+  },
+  {
+    "filename": "necklace/necklace_272.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 178
+  },
+  {
+    "filename": "necklace/necklace_273.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 179
+  },
+  {
+    "filename": "necklace/necklace_274.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 180
+  },
+  {
+    "filename": "necklace/necklace_275.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 181
+  },
+  {
+    "filename": "necklace/necklace_276.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 182
+  },
+  {
+    "filename": "necklace/necklace_277.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 183
+  },
+  {
+    "filename": "necklace/necklace_278.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 184
+  },
+  {
+    "filename": "necklace/necklace_279.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 185
+  },
+  {
+    "filename": "necklace/necklace_28.jpg",
+    "tags": [
+      "cocktail jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 186
+  },
+  {
+    "filename": "necklace/necklace_280.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 187
+  },
+  {
+    "filename": "necklace/necklace_281.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 188
+  },
+  {
+    "filename": "necklace/necklace_282.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 189
+  },
+  {
+    "filename": "necklace/necklace_283.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 190
+  },
+  {
+    "filename": "necklace/necklace_284.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 191
+  },
+  {
+    "filename": "necklace/necklace_285.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 192
+  },
+  {
+    "filename": "necklace/necklace_286.jpg",
+    "tags": [
+      "gold jewelry",
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 193
+  },
+  {
+    "filename": "necklace/necklace_287.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 194
+  },
+  {
+    "filename": "necklace/necklace_288.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 195
+  },
+  {
+    "filename": "necklace/necklace_289.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 196
+  },
+  {
+    "filename": "necklace/necklace_29.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 197
+  },
+  {
+    "filename": "necklace/necklace_290.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 198
+  },
+  {
+    "filename": "necklace/necklace_291.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 199
+  },
+  {
+    "filename": "necklace/necklace_292.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 200
+  },
+  {
+    "filename": "necklace/necklace_293.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 201
+  },
+  {
+    "filename": "necklace/necklace_294.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 202
+  },
+  {
+    "filename": "necklace/necklace_295.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 203
+  },
+  {
+    "filename": "necklace/necklace_296.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 204
+  },
+  {
+    "filename": "necklace/necklace_297.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 205
+  },
+  {
+    "filename": "necklace/necklace_298.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 206
+  },
+  {
+    "filename": "necklace/necklace_299.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 207
+  },
+  {
+    "filename": "necklace/necklace_3.jpg",
+    "tags": [
+      "emerald jewelry",
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 208
+  },
+  {
+    "filename": "necklace/necklace_30.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 209
+  },
+  {
+    "filename": "necklace/necklace_300.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 210
+  },
+  {
+    "filename": "necklace/necklace_301.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 211
+  },
+  {
+    "filename": "necklace/necklace_302.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 212
+  },
+  {
+    "filename": "necklace/necklace_303.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 213
+  },
+  {
+    "filename": "necklace/necklace_304.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 214
+  },
+  {
+    "filename": "necklace/necklace_305.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 215
+  },
+  {
+    "filename": "necklace/necklace_306.jpg",
+    "tags": [
+      "gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 216
+  },
+  {
+    "filename": "necklace/necklace_307.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 217
+  },
+  {
+    "filename": "necklace/necklace_308.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 218
+  },
+  {
+    "filename": "necklace/necklace_309.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 219
+  },
+  {
+    "filename": "necklace/necklace_31.jpg",
+    "tags": [
+      "emerald jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 220
+  },
+  {
+    "filename": "necklace/necklace_310.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 221
+  },
+  {
+    "filename": "necklace/necklace_311.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 222
+  },
+  {
+    "filename": "necklace/necklace_312.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 223
+  },
+  {
+    "filename": "necklace/necklace_313.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 224
+  },
+  {
+    "filename": "necklace/necklace_314.jpg",
+    "tags": [
+      "gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 225
+  },
+  {
+    "filename": "necklace/necklace_315.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 226
+  },
+  {
+    "filename": "necklace/necklace_316.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 227
+  },
+  {
+    "filename": "necklace/necklace_317.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 228
+  },
+  {
+    "filename": "necklace/necklace_318.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 229
+  },
+  {
+    "filename": "necklace/necklace_319.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 230
+  },
+  {
+    "filename": "necklace/necklace_32.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "bracelet"
+    ],
+    "category": "Bracelet",
+    "embedding_index": 231
+  },
+  {
+    "filename": "necklace/necklace_320.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 232
+  },
+  {
+    "filename": "necklace/necklace_33.jpg",
+    "tags": [
+      "statement jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 233
+  },
+  {
+    "filename": "necklace/necklace_34.jpg",
+    "tags": [
+      "bracelet"
+    ],
+    "category": "Bracelet",
+    "embedding_index": 234
+  },
+  {
+    "filename": "necklace/necklace_35.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 235
+  },
+  {
+    "filename": "necklace/necklace_36.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 236
+  },
+  {
+    "filename": "necklace/necklace_37.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 237
+  },
+  {
+    "filename": "necklace/necklace_38.jpg",
+    "tags": [
+      "bracelet",
+      "bangle"
+    ],
+    "category": "Bracelet",
+    "embedding_index": 238
+  },
+  {
+    "filename": "necklace/necklace_39.jpg",
+    "tags": [
+      "filigree design"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 239
+  },
+  {
+    "filename": "necklace/necklace_4.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 240
+  },
+  {
+    "filename": "necklace/necklace_40.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 241
+  },
+  {
+    "filename": "necklace/necklace_41.jpg",
+    "tags": [
+      "bangle",
+      "bracelet"
+    ],
+    "category": "Bangle",
+    "embedding_index": 242
+  },
+  {
+    "filename": "necklace/necklace_42.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 243
+  },
+  {
+    "filename": "necklace/necklace_43.jpg",
+    "tags": [
+      "bangle",
+      "bracelet"
+    ],
+    "category": "Bangle",
+    "embedding_index": 244
+  },
+  {
+    "filename": "necklace/necklace_44.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 245
+  },
+  {
+    "filename": "necklace/necklace_45.jpg",
+    "tags": [
+      "bridal jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 246
+  },
+  {
+    "filename": "necklace/necklace_46.jpg",
+    "tags": [
+      "bracelet",
+      "bangle"
+    ],
+    "category": "Bracelet",
+    "embedding_index": 247
+  },
+  {
+    "filename": "necklace/necklace_47.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 248
+  },
+  {
+    "filename": "necklace/necklace_48.jpg",
+    "tags": [
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 249
+  },
+  {
+    "filename": "necklace/necklace_49.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 250
+  },
+  {
+    "filename": "necklace/necklace_50.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 251
+  },
+  {
+    "filename": "necklace/necklace_51.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 252
+  },
+  {
+    "filename": "necklace/necklace_52.jpg",
+    "tags": [
+      "sapphire jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 253
+  },
+  {
+    "filename": "necklace/necklace_53.jpg",
+    "tags": [
+      "sapphire jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 254
+  },
+  {
+    "filename": "necklace/necklace_54.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 255
+  },
+  {
+    "filename": "necklace/necklace_55.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 256
+  },
+  {
+    "filename": "necklace/necklace_56.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 257
+  },
+  {
+    "filename": "necklace/necklace_57.jpg",
+    "tags": [
+      "silver jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 258
+  },
+  {
+    "filename": "necklace/necklace_58.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 259
+  },
+  {
+    "filename": "necklace/necklace_59.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 260
+  },
+  {
+    "filename": "necklace/necklace_6.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 261
+  },
+  {
+    "filename": "necklace/necklace_60.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 262
+  },
+  {
+    "filename": "necklace/necklace_61.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 263
+  },
+  {
+    "filename": "necklace/necklace_62.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 264
+  },
+  {
+    "filename": "necklace/necklace_63.jpg",
+    "tags": [
+      "silver jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 265
+  },
+  {
+    "filename": "necklace/necklace_64.jpg",
+    "tags": [
+      "pendant"
+    ],
+    "category": "Pendant",
+    "embedding_index": 266
+  },
+  {
+    "filename": "necklace/necklace_65.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 267
+  },
+  {
+    "filename": "necklace/necklace_66.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 268
+  },
+  {
+    "filename": "necklace/necklace_67.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 269
+  },
+  {
+    "filename": "necklace/necklace_68.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 270
+  },
+  {
+    "filename": "necklace/necklace_69.jpg",
+    "tags": [
+      "sapphire jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 271
+  },
+  {
+    "filename": "necklace/necklace_7.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 272
+  },
+  {
+    "filename": "necklace/necklace_70.jpg",
+    "tags": [
+      "emerald jewelry",
+      "art deco jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 273
+  },
+  {
+    "filename": "necklace/necklace_71.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "chain"
+    ],
+    "category": "Chain",
+    "embedding_index": 274
+  },
+  {
+    "filename": "necklace/necklace_72.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 275
+  },
+  {
+    "filename": "necklace/necklace_73.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 276
+  },
+  {
+    "filename": "necklace/necklace_74.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 277
+  },
+  {
+    "filename": "necklace/necklace_75.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 278
+  },
+  {
+    "filename": "necklace/necklace_76.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 279
+  },
+  {
+    "filename": "necklace/necklace_77.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 280
+  },
+  {
+    "filename": "necklace/necklace_78.jpg",
+    "tags": [
+      "luxury jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 281
+  },
+  {
+    "filename": "necklace/necklace_79.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 282
+  },
+  {
+    "filename": "necklace/necklace_80.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 283
+  },
+  {
+    "filename": "necklace/necklace_81.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 284
+  },
+  {
+    "filename": "necklace/necklace_82.jpg",
+    "tags": [
+      "art deco jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 285
+  },
+  {
+    "filename": "necklace/necklace_83.jpg",
+    "tags": [
+      "statement jewelry",
+      "art deco jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 286
+  },
+  {
+    "filename": "necklace/necklace_84.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 287
+  },
+  {
+    "filename": "necklace/necklace_85.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 288
+  },
+  {
+    "filename": "necklace/necklace_86.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 289
+  },
+  {
+    "filename": "necklace/necklace_87.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 290
+  },
+  {
+    "filename": "necklace/necklace_88.jpg",
+    "tags": [
+      "statement jewelry",
+      "formal jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 291
+  },
+  {
+    "filename": "necklace/necklace_89.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 292
+  },
+  {
+    "filename": "necklace/necklace_9.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 293
+  },
+  {
+    "filename": "necklace/necklace_91.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 294
+  },
+  {
+    "filename": "necklace/necklace_93.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 295
+  },
+  {
+    "filename": "necklace/necklace_95.jpg",
+    "tags": [
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 296
+  },
+  {
+    "filename": "necklace/necklace_96.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 297
+  },
+  {
+    "filename": "necklace/necklace_97.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 298
+  },
+  {
+    "filename": "necklace/necklace_98.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 299
+  },
+  {
+    "filename": "necklace/necklace_99.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 300
+  },
+  {
+    "filename": "ring/ring_001.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 301
+  },
+  {
+    "filename": "ring/ring_002.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 302
+  },
+  {
+    "filename": "ring/ring_003.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 303
+  },
+  {
+    "filename": "ring/ring_004.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 304
+  },
+  {
+    "filename": "ring/ring_005.jpg",
+    "tags": [
+      "ring",
+      "engagement ring",
+      "gold jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 305
+  },
+  {
+    "filename": "ring/ring_006.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 306
+  },
+  {
+    "filename": "ring/ring_007.jpg",
+    "tags": [
+      "ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 307
+  },
+  {
+    "filename": "ring/ring_008.jpg",
+    "tags": [
+      "engagement ring",
+      "ring",
+      "sapphire jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 308
+  },
+  {
+    "filename": "ring/ring_009.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 309
+  },
+  {
+    "filename": "ring/ring_013.jpg",
+    "tags": [
+      "ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 310
+  },
+  {
+    "filename": "ring/ring_014.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 311
+  },
+  {
+    "filename": "ring/ring_015.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 312
+  },
+  {
+    "filename": "ring/ring_016.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 313
+  },
+  {
+    "filename": "ring/ring_017.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 314
+  },
+  {
+    "filename": "ring/ring_018.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 315
+  },
+  {
+    "filename": "ring/ring_019.jpg",
+    "tags": [
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 316
+  },
+  {
+    "filename": "ring/ring_020.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 317
+  },
+  {
+    "filename": "ring/ring_021.jpg",
+    "tags": [
+      "engagement ring",
+      "diamond jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 318
+  },
+  {
+    "filename": "ring/ring_022.jpg",
+    "tags": [
+      "engagement ring",
+      "rose gold jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 319
+  },
+  {
+    "filename": "ring/ring_023.jpg",
+    "tags": [
+      "ring",
+      "diamond jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 320
+  },
+  {
+    "filename": "ring/ring_024.jpg",
+    "tags": [
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 321
+  },
+  {
+    "filename": "ring/ring_025.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 322
+  },
+  {
+    "filename": "ring/ring_026.jpg",
+    "tags": [
+      "sapphire jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 323
+  },
+  {
+    "filename": "ring/ring_027.jpg",
+    "tags": [
+      "ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 324
+  },
+  {
+    "filename": "ring/ring_028.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 325
+  },
+  {
+    "filename": "ring/ring_029.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 326
+  },
+  {
+    "filename": "ring/ring_030.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 327
+  },
+  {
+    "filename": "ring/ring_031.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 328
+  },
+  {
+    "filename": "ring/ring_032.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 329
+  },
+  {
+    "filename": "ring/ring_033.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 330
+  },
+  {
+    "filename": "ring/ring_034.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 331
+  },
+  {
+    "filename": "ring/ring_035.jpg",
+    "tags": [
+      "engagement ring",
+      "diamond jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 332
+  },
+  {
+    "filename": "ring/ring_036.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 333
+  },
+  {
+    "filename": "ring/ring_037.jpg",
+    "tags": [
+      "engagement ring",
+      "ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 334
+  },
+  {
+    "filename": "ring/ring_038.jpg",
+    "tags": [
+      "sapphire jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 335
+  },
+  {
+    "filename": "ring/ring_039.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 336
+  },
+  {
+    "filename": "ring/ring_040.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 337
+  },
+  {
+    "filename": "ring/ring_041.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 338
+  },
+  {
+    "filename": "ring/ring_042.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 339
+  },
+  {
+    "filename": "ring/ring_043.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 340
+  },
+  {
+    "filename": "ring/ring_044.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 341
+  },
+  {
+    "filename": "ring/ring_045.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 342
+  },
+  {
+    "filename": "ring/ring_046.jpg",
+    "tags": [
+      "engagement ring",
+      "diamond jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 343
+  },
+  {
+    "filename": "ring/ring_047.jpg",
+    "tags": [
+      "ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 344
+  },
+  {
+    "filename": "ring/ring_048.jpg",
+    "tags": [
+      "ring",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 345
+  },
+  {
+    "filename": "ring/ring_049.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 346
+  },
+  {
+    "filename": "ring/ring_050.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 347
+  },
+  {
+    "filename": "ring/ring_051.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 348
+  },
+  {
+    "filename": "ring/ring_052.jpg",
+    "tags": [
+      "engagement ring",
+      "diamond jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 349
+  },
+  {
+    "filename": "ring/ring_053.jpg",
+    "tags": [
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 350
+  },
+  {
+    "filename": "ring/ring_054.jpg",
+    "tags": [
+      "engagement ring",
+      "diamond jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 351
+  },
+  {
+    "filename": "ring/ring_055.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "pearl jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 352
+  },
+  {
+    "filename": "ring/ring_056.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 353
+  },
+  {
+    "filename": "ring/ring_057.jpg",
+    "tags": [
+      "platinum jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 354
+  },
+  {
+    "filename": "ring/ring_058.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 355
+  },
+  {
+    "filename": "ring/ring_059.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 356
+  },
+  {
+    "filename": "ring/ring_060.jpg",
+    "tags": [
+      "platinum jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 357
+  },
+  {
+    "filename": "ring/ring_061.jpg",
+    "tags": [
+      "sapphire jewelry",
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 358
+  },
+  {
+    "filename": "ring/ring_062.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 359
+  },
+  {
+    "filename": "ring/ring_063.jpg",
+    "tags": [
+      "filigree design",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 360
+  },
+  {
+    "filename": "ring/ring_064.png",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 361
+  },
+  {
+    "filename": "ring/ring_065.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 362
+  },
+  {
+    "filename": "ring/ring_066.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 363
+  },
+  {
+    "filename": "ring/ring_067.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 364
+  },
+  {
+    "filename": "ring/ring_068.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 365
+  },
+  {
+    "filename": "ring/ring_069.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 366
+  },
+  {
+    "filename": "ring/ring_070.jpg",
+    "tags": [
+      "sapphire jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 367
+  },
+  {
+    "filename": "ring/ring_071.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 368
+  },
+  {
+    "filename": "ring/ring_072.jpg",
+    "tags": [
+      "ruby jewelry",
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 369
+  },
+  {
+    "filename": "ring/ring_073.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 370
+  },
+  {
+    "filename": "ring/ring_074.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 371
+  },
+  {
+    "filename": "ring/ring_075.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 372
+  },
+  {
+    "filename": "ring/ring_076.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 373
+  },
+  {
+    "filename": "ring/ring_077.jpg",
+    "tags": [
+      "gemstone jewelry",
+      "modern jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 374
+  },
+  {
+    "filename": "ring/ring_078.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry",
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 375
+  },
+  {
+    "filename": "ring/ring_079.jpg",
+    "tags": [
+      "bangle",
+      "gold jewelry"
+    ],
+    "category": "Bangle",
+    "embedding_index": 376
+  },
+  {
+    "filename": "ring/ring_080.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 377
+  },
+  {
+    "filename": "ring/ring_081.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 378
+  },
+  {
+    "filename": "ring/ring_082.jpg",
+    "tags": [
+      "filigree design"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 379
+  },
+  {
+    "filename": "ring/ring_083.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 380
+  },
+  {
+    "filename": "ring/ring_084.jpg",
+    "tags": [
+      "gold jewelry",
+      "modern jewelry",
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 381
+  },
+  {
+    "filename": "ring/ring_085.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 382
+  },
+  {
+    "filename": "ring/ring_086.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 383
+  },
+  {
+    "filename": "ring/ring_087.jpg",
+    "tags": [
+      "emerald jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 384
+  },
+  {
+    "filename": "ring/ring_088.jpg",
+    "tags": [
+      "sapphire jewelry",
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 385
+  },
+  {
+    "filename": "ring/ring_089.jpg",
+    "tags": [
+      "platinum jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 386
+  },
+  {
+    "filename": "ring/ring_090.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 387
+  },
+  {
+    "filename": "ring/ring_091.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 388
+  },
+  {
+    "filename": "ring/ring_092.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 389
+  },
+  {
+    "filename": "ring/ring_093.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 390
+  },
+  {
+    "filename": "ring/ring_094.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 391
+  },
+  {
+    "filename": "ring/ring_095.jpg",
+    "tags": [
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 392
+  },
+  {
+    "filename": "ring/ring_096.jpg",
+    "tags": [
+      "art deco jewelry",
+      "filigree design"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 393
+  },
+  {
+    "filename": "ring/ring_097.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 394
+  },
+  {
+    "filename": "ring/ring_098.jpg",
+    "tags": [
+      "diamond jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 395
+  },
+  {
+    "filename": "ring/ring_099.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 396
+  },
+  {
+    "filename": "ring/ring_100.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 397
+  },
+  {
+    "filename": "ring/ring_101.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 398
+  },
+  {
+    "filename": "ring/ring_102.jpg",
+    "tags": [
+      "platinum jewelry",
+      "diamond jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 399
+  },
+  {
+    "filename": "ring/ring_103.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 400
+  },
+  {
+    "filename": "ring/ring_104.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 401
+  },
+  {
+    "filename": "ring/ring_105.jpg",
+    "tags": [
+      "gemstone jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 402
+  },
+  {
+    "filename": "ring/ring_106.jpg",
+    "tags": [
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 403
+  },
+  {
+    "filename": "ring/ring_107.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 404
+  },
+  {
+    "filename": "ring/ring_108.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 405
+  },
+  {
+    "filename": "ring/ring_109.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 406
+  },
+  {
+    "filename": "ring/ring_110.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 407
+  },
+  {
+    "filename": "ring/ring_111.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 408
+  },
+  {
+    "filename": "ring/ring_112.jpg",
+    "tags": [
+      "engagement ring",
+      "platinum jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 409
+  },
+  {
+    "filename": "ring/ring_113.jpg",
+    "tags": [
+      "luxury jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 410
+  },
+  {
+    "filename": "ring/ring_114.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 411
+  },
+  {
+    "filename": "ring/ring_115.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 412
+  },
+  {
+    "filename": "ring/ring_116.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 413
+  },
+  {
+    "filename": "ring/ring_117.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 414
+  },
+  {
+    "filename": "ring/ring_118.jpg",
+    "tags": [
+      "art deco jewelry",
+      "luxury jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 415
+  },
+  {
+    "filename": "ring/ring_119.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 416
+  },
+  {
+    "filename": "ring/ring_120.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 417
+  },
+  {
+    "filename": "ring/ring_121.jpg",
+    "tags": [
+      "ring",
+      "gold jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 418
+  },
+  {
+    "filename": "ring/ring_122.jpg",
+    "tags": [
+      "modern jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 419
+  },
+  {
+    "filename": "ring/ring_123.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 420
+  },
+  {
+    "filename": "ring/ring_124.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 421
+  },
+  {
+    "filename": "ring/ring_125.jpg",
+    "tags": [
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 422
+  },
+  {
+    "filename": "ring/ring_126.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 423
+  },
+  {
+    "filename": "ring/ring_127.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 424
+  },
+  {
+    "filename": "ring/ring_128.jpg",
+    "tags": [
+      "ring",
+      "minimalist jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 425
+  },
+  {
+    "filename": "ring/ring_129.jpg",
+    "tags": [
+      "bridal jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 426
+  },
+  {
+    "filename": "ring/ring_130.jpg",
+    "tags": [
+      "luxury jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 427
+  },
+  {
+    "filename": "ring/ring_131.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 428
+  },
+  {
+    "filename": "ring/ring_132.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 429
+  },
+  {
+    "filename": "ring/ring_133.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 430
+  },
+  {
+    "filename": "ring/ring_134.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 431
+  },
+  {
+    "filename": "ring/ring_135.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 432
+  },
+  {
+    "filename": "ring/ring_136.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 433
+  },
+  {
+    "filename": "ring/ring_137.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 434
+  },
+  {
+    "filename": "ring/ring_138.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 435
+  },
+  {
+    "filename": "ring/ring_139.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 436
+  },
+  {
+    "filename": "ring/ring_140.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 437
+  },
+  {
+    "filename": "ring/ring_141.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 438
+  },
+  {
+    "filename": "ring/ring_142.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 439
+  },
+  {
+    "filename": "ring/ring_143.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 440
+  },
+  {
+    "filename": "ring/ring_144.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 441
+  },
+  {
+    "filename": "ring/ring_145.jpg",
+    "tags": [
+      "platinum jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 442
+  },
+  {
+    "filename": "ring/ring_146.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 443
+  },
+  {
+    "filename": "ring/ring_147.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 444
+  },
+  {
+    "filename": "ring/ring_148.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 445
+  },
+  {
+    "filename": "ring/ring_149.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 446
+  },
+  {
+    "filename": "ring/ring_150.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 447
+  },
+  {
+    "filename": "ring/ring_151.jpg",
+    "tags": [
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 448
+  },
+  {
+    "filename": "ring/ring_152.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 449
+  },
+  {
+    "filename": "ring/ring_153.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 450
+  },
+  {
+    "filename": "ring/ring_154.jpg",
+    "tags": [
+      "modern jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 451
+  },
+  {
+    "filename": "ring/ring_155.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 452
+  },
+  {
+    "filename": "ring/ring_156.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 453
+  },
+  {
+    "filename": "ring/ring_157.jpg",
+    "tags": [
+      "rose gold jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 454
+  },
+  {
+    "filename": "ring/ring_158.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 455
+  },
+  {
+    "filename": "ring/ring_159.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 456
+  },
+  {
+    "filename": "ring/ring_160.jpg",
+    "tags": [
+      "engagement ring",
+      "minimalist jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 457
+  },
+  {
+    "filename": "ring/ring_161.jpg",
+    "tags": [
+      "ruby jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 458
+  },
+  {
+    "filename": "ring/ring_162.jpg",
+    "tags": [
+      "diamond jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 459
+  },
+  {
+    "filename": "ring/ring_163.jpg",
+    "tags": [
+      "minimalist jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 460
+  },
+  {
+    "filename": "ring/ring_164.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 461
+  },
+  {
+    "filename": "ring/ring_165.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 462
+  },
+  {
+    "filename": "ring/ring_166.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 463
+  },
+  {
+    "filename": "ring/ring_167.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 464
+  },
+  {
+    "filename": "ring/ring_168.jpg",
+    "tags": [
+      "emerald jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 465
+  },
+  {
+    "filename": "ring/ring_169.jpg",
+    "tags": [
+      "engagement ring",
+      "diamond jewelry"
+    ],
+    "category": "Ring",
+    "embedding_index": 466
+  },
+  {
+    "filename": "ring/ring_170.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 467
+  },
+  {
+    "filename": "ring/ring_171.jpg",
+    "tags": [
+      "platinum jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 468
+  },
+  {
+    "filename": "ring/ring_172.jpg",
+    "tags": [
+      "minimalist jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 469
+  },
+  {
+    "filename": "ring/ring_173.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 470
+  },
+  {
+    "filename": "ring/ring_174.jpg",
+    "tags": [
+      "modern jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 471
+  },
+  {
+    "filename": "ring/ring_175.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 472
+  },
+  {
+    "filename": "ring/ring_176.jpg",
+    "tags": [
+      "rose gold jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 473
+  },
+  {
+    "filename": "ring/ring_177.jpg",
+    "tags": [
+      "ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 474
+  },
+  {
+    "filename": "ring/ring_178.jpg",
+    "tags": [
+      "platinum jewelry",
+      "silver jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 475
+  },
+  {
+    "filename": "ring/ring_179.jpg",
+    "tags": [
+      "diamond jewelry",
+      "platinum jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 476
+  },
+  {
+    "filename": "ring/ring_180.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 477
+  },
+  {
+    "filename": "ring/ring_181.jpg",
+    "tags": [
+      "gold jewelry",
+      "modern jewelry",
+      "bangle"
+    ],
+    "category": "Bangle",
+    "embedding_index": 478
+  },
+  {
+    "filename": "ring/ring_182.jpg",
+    "tags": [],
+    "category": "Jewelry",
+    "embedding_index": 479
+  },
+  {
+    "filename": "ring/ring_183.jpg",
+    "tags": [
+      "modern jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 480
+  },
+  {
+    "filename": "ring/ring_184.jpg",
+    "tags": [
+      "luxury jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 481
+  },
+  {
+    "filename": "ring/ring_185.jpg",
+    "tags": [
+      "platinum jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 482
+  },
+  {
+    "filename": "ring/ring_187.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 483
+  },
+  {
+    "filename": "ring/ring_188.jpg",
+    "tags": [
+      "sapphire jewelry",
+      "gemstone jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 484
+  },
+  {
+    "filename": "ring/ring_189.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 485
+  },
+  {
+    "filename": "ring/ring_190.jpg",
+    "tags": [
+      "modern jewelry"
+    ],
+    "category": "Jewelry",
+    "embedding_index": 486
+  },
+  {
+    "filename": "ring/ring_191.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 487
+  },
+  {
+    "filename": "ring/ring_192.jpg",
+    "tags": [
+      "gemstone jewelry",
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 488
+  },
+  {
+    "filename": "ring/ring_193.jpg",
+    "tags": [
+      "engagement ring"
+    ],
+    "category": "Ring",
+    "embedding_index": 489
+  }
+]

@@ -1,0 +1,18 @@
+# ── Core ────────────────────────────────────────────
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+python-multipart>=0.0.9
+
+# ── ML / Embeddings ────────────────────────────────
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.40.0
+Pillow>=10.2.0
+
+# ── Vector DB ──────────────────────────────────────
+faiss-cpu>=1.8.0
+
+# ── Utilities ──────────────────────────────────────
+numpy>=1.26.0
